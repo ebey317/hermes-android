@@ -2,7 +2,7 @@
 
 > Install [Hermes Agent](https://github.com/NousResearch/hermes-agent) natively on Android through Termux, with a browser-based Web UI and optional Tailscale remote access.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: All rights reserved](https://img.shields.io/badge/License-All%20rights%20reserved-red.svg)](LICENSE)
 [![Platform: Android](https://img.shields.io/badge/Platform-Android-brightgreen?logo=android)](https://termux.dev)
 [![Shell](https://img.shields.io/badge/Shell-Bash-blue.svg)]()
 
@@ -130,7 +130,7 @@ And in the browser:
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Copyright © 2026 Master AI (Elijah Wilkins). All rights reserved. See [LICENSE](LICENSE).
 
 ---
 
